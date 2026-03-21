@@ -1,0 +1,19 @@
+💡 Ideia 1 — Sistema de Controle de Acesso com Registro de Presença
+
+RFID → identifica quem entrou (cada cartão = uma pessoa)
+PIR → detecta se há alguém na sala/ambiente
+App → mostra quem está dentro, horários de entrada/saída, gráfico de ocupação ao longo do dia
+Atuador → relé abre uma fechadura/cancela, ou LED/buzzer
+
+💡 Ideia 2 — Estacionamento Inteligente
+
+RFID → identifica o carro/usuário que está entrando
+PIR → detecta se a vaga está ocupada
+Comprar: sensor ultrassônico HC-SR04 (~R$10) para medir distância até o carro
+App → mapa de vagas, histórico de uso, gráfico de ocupação por hora
+
+💡 Ideia 3 — Controle de Acesso a Servidor/Armário
+
+RFID → só abre com cartão autorizado
+PIR → detecta movimento suspeito e dispara alerta
+App → log de acessos, gráfico de tentativas por dia, botão para bloquear/liberar acesso remotamente
